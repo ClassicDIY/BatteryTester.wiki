@@ -21,25 +21,4 @@ Raspberry Pi setup
 
 > **sudo apt full-upgrade**
 
-* Install the Mosquitto Broker:
-	> **sudo apt install -y mosquitto mosquitto-clients**
 
-* Auto start on boot:
-	> **sudo systemctl enable mosquitto.service**
-	
-* Test the installation:
-	> **mosquitto -v ** 
-	(Note: sometimes the command mosquitto -v prompts a warning message saying “Error: Address already in use“. That warning message means that your Mosquitto Broker is already running, so don’t worry about that.)
-
-* Edit the mosquito configuration:	
-> **sudo nano /etc/mosquitto/mosquitto.conf**
-
-# include_dir /etc/mosquitto/conf.d
-allow_anonymous false
-password_file /etc/mosquito/pwfile
-listener 1883
-
-sudo mosquitto_passwd -c /etc/mosquitto/pwfile argon
-(secret)
-
-sudo systemctl status mosquitto
