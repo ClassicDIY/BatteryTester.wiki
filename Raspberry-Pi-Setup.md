@@ -1,16 +1,25 @@
 Raspberry Pi setup
 
-Flash Rasbian onto SD card* 
-create an empty text file named ssh to the root directory* 
+Flash Rasbian onto SD card.
+ 
+create an empty text file named ssh to the root directory
+
 install sd card into rpi* 
+
 log in using putty with pi raspberry* 
+
 sudo raspi-config* 
+
 update* 
+
 hostname -I 
+
 Copy public key to rPi:
+
 cat ~/.ssh/id_rsa.pub | ssh pi@192.168.86.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'
 
 sudo apt update
+
 sudo apt full-upgrade
 
 Install the Mosquitto Broker:
