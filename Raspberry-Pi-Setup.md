@@ -29,7 +29,7 @@
 
 * Install git: **sudo apt install -y git curl**
 
-* **cd ~**
+* cd ~
 
 * Get IOTStack from github using git: **git clone https://github.com/SensorsIot/IOTstack.git IOTstack**
 
@@ -43,7 +43,7 @@
 
 * **docker-compose up -d**
 
-### Setup Portainer-ce: [IOTstack/Containers/Portainer-ce](https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)
+### Setup Portainer-ce: (https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)
 
 * Browse **192.168.86.25:9002**
 
@@ -51,7 +51,7 @@
 * Select: "Docker (Manage the local Docker environment)"
 * Connect
 
-###  Setup Mosquito: [IOTstack/Containers/Mosquitto](https://sensorsiot.github.io/IOTstack/Containers/Mosquitto/)
+###  Setup Mosquito: (https://sensorsiot.github.io/IOTstack/Containers/Mosquitto/)
 
 * docker exec -it mosquitto sh
 * mosquitto_passwd -c /mosquitto/pwfile/pwfile YourMQTTUserName
