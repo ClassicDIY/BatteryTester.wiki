@@ -1,4 +1,4 @@
-Raspberry Pi setup
+## Raspberry Pi setup
 
 * Flash the Raspberry Pi OS (32-bit) onto SD card using the Raspberry Pi Imager found at [www.raspberrypi.org/software](https://www.raspberrypi.org/software/). 
 
@@ -16,47 +16,47 @@ Raspberry Pi setup
 
 * Change the default password using: **passwd** or use passwordless SSH access by copying your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md): Using powershell on Windows 10, execute: **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.0.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
 
-* Update the OS
-> **sudo apt update**
+## Update the OS
+* **sudo apt update**
 
-> **sudo apt full-upgrade**
+* **sudo apt full-upgrade**
 
-> **sudo reboot 
+* **sudo reboot 
 
 * login again with **ssh pi@192.168.86.25**
 
-* Setup IOTstack:
+## Setup IOTstack:
 
-> Install git: **sudo apt install -y git curl**
+* Install git: **sudo apt install -y git curl**
 
-> **cd ~**
+* **cd ~**
 
-> Get IOTStack from github using git: **git clone https://github.com/SensorsIot/IOTstack.git IOTstack**
+* Get IOTStack from github using git: **git clone https://github.com/SensorsIot/IOTstack.git IOTstack**
 
-> **cd ~/IOTstack**
+* **cd ~/IOTstack**
 
-> **./menu.sh**
+* **./menu.sh**
 
-> Select "Build Stack"
+* Select "Build Stack"
 
-> Select: Portainer-ce Node-RED InfluxDB Grafana Eclipse-Mosquito Telegraph MariaDB
+* Select: Portainer-ce Node-RED InfluxDB Grafana Eclipse-Mosquito Telegraph MariaDB
 
-> **docker-compose up -d**
+* **docker-compose up -d**
 
-Setup Portainer-ce: [IOTstack/Containers/Portainer-ce](https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)
+### Setup Portainer-ce: [IOTstack/Containers/Portainer-ce](https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)
 
-> 192.168.86.25:9002
+* Browse **192.168.86.25:9002**
 
-> Create "admin" User & Password
-> Select: "Docker (Manage the local Docker environment)"
-> Connect
+* Create "admin" User & Password
+* Select: "Docker (Manage the local Docker environment)"
+* Connect
 
-> Setup Mosquito: [IOTstack/Containers/Mosquitto](https://sensorsiot.github.io/IOTstack/Containers/Mosquitto/)
+###  Setup Mosquito: [IOTstack/Containers/Mosquitto](https://sensorsiot.github.io/IOTstack/Containers/Mosquitto/)
 
-> docker exec -it mosquitto sh
-> mosquitto_passwd -c /mosquitto/pwfile/pwfile YourMQTTUserName
-> pw
-> re-enter pw
-> exit
+* docker exec -it mosquitto sh
+* mosquitto_passwd -c /mosquitto/pwfile/pwfile YourMQTTUserName
+ pw
+ re-enter pw
+ exit
 
-> Connect to MQTT broker using MQTTfx
+* Connect to MQTT broker using MQTTfx
