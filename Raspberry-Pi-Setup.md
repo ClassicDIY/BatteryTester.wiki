@@ -21,7 +21,7 @@
 
 * **sudo apt full-upgrade**
 
-* **sudo reboot 
+* **sudo reboot **
 
 * login again with **ssh pi@192.168.86.25**
 
