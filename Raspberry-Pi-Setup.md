@@ -2,9 +2,9 @@ Raspberry Pi setup
 
 * Flash the Raspberry Pi OS (32-bit) onto SD card using the Raspberry Pi Imager found at [www.raspberrypi.org/software](https://www.raspberrypi.org/software/).
  
-* For headless setup, SSH can be enabled by placing a file named ssh onto the boot partition of the SD card (see [www.raspberrypi.org/documentation/remote-access/ssh](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md))
+* For headless setup, SSH can be enabled by placing a file named **ssh** onto the boot partition of the SD card (see [www.raspberrypi.org/documentation/remote-access/ssh](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md))
 
-* install sd card into rpi
+* install sd card into rpi and power it up.
 
 * Find raspberry pi's IP address on your router and reserve address. (example used below 192.168.0.25)
 
@@ -14,7 +14,7 @@ Raspberry Pi setup
 
 * select **update** then **Finish **when done
 
-* To setup passwordless SSH access, copy your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md):
+* Change the default password using: **passwd** or use passwordless SSH access by copying your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md):
 
 > Using powershell on Windows 10, execute: **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.0.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
 
@@ -23,4 +23,35 @@ Raspberry Pi setup
 
 > **sudo apt full-upgrade**
 
+> **sudo reboot 
 
+* login again with **ssh pi@192.168.86.25**
+
+* Setup IOTstack:
+
+> Install git: **sudo apt install -y git curl**
+> **cd ~**
+> Get IOTStack from github using git: **git clone https://github.com/SensorsIot/IOTstack.git IOTstack**
+> **cd ~/IOTstack**
+> **./menu.sh**
+> Select "Build Stack"
+> Select: Portainer-ce Node-RED InfluxDB Grafana Eclipse-Mosquito Telegraph MariaDB
+docker-compose up -d
+
+Setup Portainer-ce:
+
+> 192.168.86.25:9002
+
+> Create "admin" User & Password
+> Select: "Docker (Manage the local Docker environment)"
+> Connect
+
+> Setup Mosquito: 
+
+> docker exec -it mosquitto sh
+> mosquitto_passwd -c /mosquitto/pwfile/pwfile YourMQTTUserName
+> pw
+> re-enter pw
+> exit
+
+> Connect to MQTT broker using MQTTfx
