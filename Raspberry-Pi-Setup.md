@@ -29,7 +29,7 @@
 
 * Install git: **sudo apt install -y git curl**
 
-* **cd ~**
+* **cd ~ **
 
 * Get IOTStack from github using git: **git clone https://github.com/SensorsIot/IOTstack.git IOTstack**
 
@@ -55,8 +55,11 @@
 
 * docker exec -it mosquitto sh
 * mosquitto_passwd -c /mosquitto/pwfile/pwfile YourMQTTUserName
- pw
- re-enter pw
- exit
+ 
+pw
+ 
+re-enter pw
+ 
+exit
 
 * Connect to MQTT broker using MQTTfx
