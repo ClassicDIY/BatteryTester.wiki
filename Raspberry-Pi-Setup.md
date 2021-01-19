@@ -12,7 +12,7 @@ Raspberry Pi setup
 
 * select **update** then **Finish **when done
 
-* Copy your public key to rPi:
+* To setup Passwordless SSH access ,copy your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md):
 
 > **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.X.X 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
 
