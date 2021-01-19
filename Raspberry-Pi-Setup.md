@@ -16,7 +16,7 @@ Raspberry Pi setup
 
 * To setup passwordless SSH access, copy your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md):
 
-> Using powershell on Windows 10, execute: **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.X.X 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
+> Using powershell on Windows 10, execute: **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.0.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
 
 * Update the OS
 > **sudo apt update**
