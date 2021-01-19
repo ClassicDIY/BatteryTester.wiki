@@ -21,7 +21,7 @@
 
 * **sudo apt full-upgrade**
 
-* **sudo reboot **
+* **sudo reboot**
 
 * login again with **ssh pi@192.168.86.25**
 
@@ -29,7 +29,7 @@
 
 * Install git: **sudo apt install -y git curl**
 
-* **cd ~ **
+* **cd ~**
 
 * Get IOTStack from github using git: **git clone https://github.com/SensorsIot/IOTstack.git IOTstack**
 
