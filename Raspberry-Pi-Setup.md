@@ -2,7 +2,7 @@ Raspberry Pi setup
 
 * Flash the Raspberry Pi OS (32-bit) onto SD card using the Raspberry Pi Imager found at [www.raspberrypi.org/software](https://www.raspberrypi.org/software/).
  
-* create an empty text file named **ssh **to the root directory
+* create an empty text file named **ssh **to the root directory (see [www.raspberrypi.org/documentation/remote-access/ssh](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md))
 
 * install sd card into rpi
 
