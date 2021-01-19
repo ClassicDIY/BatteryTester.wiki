@@ -2,28 +2,29 @@ Raspberry Pi setup
 
 * Flash the Raspberry Pi OS (32-bit) onto SD card using the Raspberry Pi Imager found at [www.raspberrypi.org/software](https://www.raspberrypi.org/software/).
  
-* create an empty text file named ssh to the root directory
+* create an empty text file named **ssh **to the root directory
 
 * install sd card into rpi
 
-* log in using putty with pi raspberry as user/pw
+* log in using putty with **pi raspberry **as user/pw
 
-* sudo raspi-config
+* run **sudo raspi-config**
 
-* update
+* select **update** then **Finish **when done
 
-* hostname -I 
+* use **hostname -I** to get the Pi's IP address
 
 * Copy your public key to rPi:
 
-> cat ~/.ssh/id_rsa.pub | ssh pi@192.168.X.X 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'
+> **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.X.X 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
 
-sudo apt update
+Update:
+**sudo apt update**
 
-sudo apt full-upgrade
+**sudo apt full-upgrade**
 
 Install the Mosquitto Broker:
-	sudo apt install -y mosquitto mosquitto-clients
+	**sudo apt install -y mosquitto mosquitto-clients**
 
 Auto start on boot:
 	sudo systemctl enable mosquitto.service
