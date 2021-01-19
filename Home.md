@@ -9,7 +9,7 @@ Each tester board has an ESP32 chip that manages the testing functions for two c
 
 ## Images
 
-<p align="center">
+<p>
   <img src="https://github.com/ClassicDIY/Battery/blob/master/Pictures/PCB_Top.PNG" width="400">
 
   <img src="https://github.com/ClassicDIY/Battery/blob/master/Pictures/PCB_Bottom.PNG" width="400">
