@@ -1,22 +1,22 @@
 Raspberry Pi setup
 
-Flash Rasbian onto SD card.
+Flash the Raspberry Pi OS (32-bit) onto SD card using the Raspberry Pi Imager found at [www.raspberrypi.org/software](https://www.raspberrypi.org/software/).
  
 create an empty text file named ssh to the root directory
 
 install sd card into rpi* 
 
-log in using putty with pi raspberry* 
+log in using putty with pi raspberry as user/pw
 
-sudo raspi-config* 
+sudo raspi-config
 
-update* 
+update
 
 hostname -I 
 
-Copy public key to rPi:
+Copy your public key to rPi:
 
-cat ~/.ssh/id_rsa.pub | ssh pi@192.168.86.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'
+cat ~/.ssh/id_rsa.pub | ssh pi@192.168.X.X 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'
 
 sudo apt update
 
