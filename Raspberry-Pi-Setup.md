@@ -30,15 +30,22 @@ Raspberry Pi setup
 * Setup IOTstack:
 
 > Install git: **sudo apt install -y git curl**
-> **cd ~**
-> Get IOTStack from github using git: **git clone https://github.com/SensorsIot/IOTstack.git IOTstack**
-> **cd ~/IOTstack**
-> **./menu.sh**
-> Select "Build Stack"
-> Select: Portainer-ce Node-RED InfluxDB Grafana Eclipse-Mosquito Telegraph MariaDB
-docker-compose up -d
 
-Setup Portainer-ce:
+> **cd ~**
+
+> Get IOTStack from github using git: **git clone https://github.com/SensorsIot/IOTstack.git IOTstack**
+
+> **cd ~/IOTstack**
+
+> **./menu.sh**
+
+> Select "Build Stack"
+
+> Select: Portainer-ce Node-RED InfluxDB Grafana Eclipse-Mosquito Telegraph MariaDB
+
+> **docker-compose up -d**
+
+Setup Portainer-ce: [IOTstack/Containers/Portainer-ce](https://sensorsiot.github.io/IOTstack/Containers/Portainer-ce/)
 
 > 192.168.86.25:9002
 
@@ -46,7 +53,7 @@ Setup Portainer-ce:
 > Select: "Docker (Manage the local Docker environment)"
 > Connect
 
-> Setup Mosquito: 
+> Setup Mosquito: [IOTstack/Containers/Mosquitto](https://sensorsiot.github.io/IOTstack/Containers/Mosquitto/)
 
 > docker exec -it mosquitto sh
 > mosquitto_passwd -c /mosquitto/pwfile/pwfile YourMQTTUserName
