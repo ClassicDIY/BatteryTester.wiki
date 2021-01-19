@@ -37,6 +37,10 @@
 
 * Run IOTStack: **./menu.sh**
 
+* Select "Native Installs"
+
+* Select "Install Docker and Docker-Compose"
+
 * Select "Build Stack"
 
 * Select: Portainer-ce Node-RED InfluxDB Grafana Eclipse-Mosquito Telegraph MariaDB
