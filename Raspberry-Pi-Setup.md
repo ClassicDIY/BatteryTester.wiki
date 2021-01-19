@@ -35,7 +35,7 @@
 
 * **cd ~/IOTstack**
 
-* **./menu.sh**
+* Run IOTStack: **./menu.sh**
 
 * Select "Build Stack"
 
@@ -62,4 +62,4 @@ re-enter pw
  
 exit
 
-* Connect to MQTT broker using MQTTfx
+* Connect to MQTT broker using MQTTfx to test.
