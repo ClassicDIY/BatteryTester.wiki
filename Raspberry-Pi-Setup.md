@@ -19,7 +19,7 @@
 ## Update the OS
 * **sudo apt update**
 
-* **sudo apt full-upgrade**
+* **sudo apt full-upgrade** (available on new versions of Pi)
 
 * **sudo reboot**
 
