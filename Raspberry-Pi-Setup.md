@@ -8,13 +8,14 @@
 
 * Find raspberry pi's IP address on your router and reserve address. (example used below 192.168.0.25)
 
-* log in using **ssh pi@192.168.0.25**
+* log in using **ssh pi@192.168.0.25** (default password is **raspberry**)
 
 * run **sudo raspi-config**
 
 * select **update** then **Finish **when done
 
-* Change the default password using: **passwd** or use passwordless SSH access by copying your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md): Using powershell on Windows 10, execute: **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.0.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
+* Change the default password using: **passwd** or use passwordless SSH access by copying your public key to rPi (see [www.raspberrypi.org/documentation/remote-access/ssh/](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md)).
+ Using powershell on Windows 10, execute: **cat ~/.ssh/id_rsa.pub | ssh pi@192.168.0.25 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'**
 
 ## Update the OS
 * **sudo apt update**
