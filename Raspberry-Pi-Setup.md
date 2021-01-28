@@ -38,11 +38,11 @@
 
 * Run IOTStack: **./menu.sh**
 
-* Select "Native Installs"
+* IOTStack should install Python, Docker and Docker compose, if it doesn't, select "Native Installs" then select "Install Docker and Docker-Compose".
 
-* Select "Install Docker and Docker-Compose"
+* Reboot the pi when done.
 
-* Select "Build Stack"
+* **cd ~/IOTstack** and run **./menu.sh** again
 
 * Select: Portainer-ce Node-RED InfluxDB Grafana Eclipse-Mosquito Telegraph MariaDB
 
