@@ -6,7 +6,7 @@
 ## PCB and Stencil from [jlcpcb](https://jlcpcb.com/)
 
 ![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/PCB_Photo_Top.png)
-![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/PCB_Photo_Bottom.jpg)
+![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/PCB_Photo_Bottom.png)
 ![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/Stencil.png)
 
 ## SMD components soldered using [Reflow Oven](https://github.com/graham22/ReflowOven)
