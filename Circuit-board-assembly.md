@@ -15,4 +15,4 @@
 ## Final assembly 
 
 ![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/ReflowDone.png)
-![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/Assembled.png)
+![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/Assembled1.png)
