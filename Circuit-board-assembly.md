@@ -1,3 +1,8 @@
+## Schematic completed using [diptrace](https://diptrace.com/)
+
+![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/ESP32.png)
+![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/TP4056.png)
+
 ## PCB layout completed using [diptrace](https://diptrace.com/)
 
 ![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/PCB_Top.PNG)
