@@ -25,3 +25,5 @@
 ## First board assembled is now working
 ![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/FirstWorking.png)
 ![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/AndroidApp.PNG)
+
+![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/First4.png)
