@@ -27,3 +27,10 @@
 ![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/AndroidApp.PNG)
 
 ![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/First4.png)
+![alt tag](https://github.com/graham22/Battery/blob/master/Pictures/Android4.PNG)
+
+## To Do List
+* Develop Web app for RPi using Python
+* Develop charts using InfluxDB and Grafana
+* Develop cell database using MariaDB
+* Add label print
