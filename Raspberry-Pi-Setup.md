@@ -68,3 +68,9 @@ re-enter pw
 exit
 
 * Connect to MQTT broker using MQTTfx to test.
+
+Install the Battery Tester Web App in a docker container.
+
+Using FTP, copy the WebApp folder from code/Python/WebApp to your root folder.
+**cd WebApp**
+run **./start.sh**
