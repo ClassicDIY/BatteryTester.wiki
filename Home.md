@@ -10,4 +10,5 @@ Each tester board has an ESP32 chip that manages the testing functions for two c
 
 ## [Raspberry Pi Setup](https://github.com/ClassicDIY/BatteryTester/wiki/Raspberry-Pi-Setup)
 
+## [Web App](https://github.com/ClassicDIY/BatteryTester/wiki/Web-App)
 
